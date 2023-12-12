@@ -10,4 +10,5 @@ These educational resources are intended to help inform data analysis with fluct
 * Best practices for AIAN Data https://www.uihi.org/resources/best-practices-for-american-indian-and-alaska-native-data-collection/.  
 * Vaccination Data Specific: "CAIR User guides" https://www.cdph.ca.gov/Programs/CID/DCDC/CAIR/Pages/CAIR-Training-Guides.aspx 
 "CAIR Snowflake"  https://www.cdph.ca.gov/Programs/CID/DCDC/CAIR/Pages/CAIR-records-LHD-COVID.aspx.
+* Non-parametric Data Analysis: https://sphweb.bumc.bu.edu/otlt/mph-modules/bs/bs704_nonparametric/bs704_nonparametric_print.html#:~:text=The%20most%20popular%20are%20the,(or%20other%20specified)%20distribution.
 
